@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MultiListView</string>
+    <string name="screen_title">分类联动</string>
+    <string name="screen_subtitle">按住右侧字母定位一级目录</string>
+    <string name="level_two">二级</string>
+    <string name="level_three">三级</string>
+    <string name="alphabet_index">字母索引</string>
+    <string name="selected_result">已选择：%1$s</string>
+</resources>
